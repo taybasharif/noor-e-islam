@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+data/.session_secret
+data/backups/
+data/*.db-shm
+data/*.db-wal
+*.log
+.env

@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-deep: #062E24;
+  --color-emerald-dark: #0B3B2E;
+  --color-emerald-mid: #134E3E;
+  --color-gold-dark: #9A7B2C;
+  --color-gold-main: #C9A23F;
+  --color-gold-light: #E6C875;
+  --color-gold-soft: #F6ECCB;
+  --color-ink-black: #0B0E0D;
+  --color-ivory-bg: #FAF6EC;
+  --color-ivory-card: #FFFDF7;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FAF6EC;
+    color: #0B0E0D;
+    overflow-x: hidden;
+  }
+
+  html[lang="ur"] body {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+    line-height: 2.15;
+  }
+
+  html[lang="ar"] body {
+    font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+    line-height: 1.9;
+  }
+}
+
+.font-urdu {
+  font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+  line-height: 2.2;
+}
+
+.font-arabic {
+  font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+  line-height: 1.95;
+}
+
+.font-quran {
+  font-family: 'Amiri Quran', 'Amiri', 'Noto Naskh Arabic', serif;
+  line-height: 2.45;
+  word-spacing: 0.12em;
+}
+
+.font-ui {
+  font-family: 'Noto Naskh Arabic', 'Amiri', 'Noto Nastaliq Urdu', serif;
+}
+
+/* Subtle Islamic Geometric Pattern Overlay */
+.islamic-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C9A23F' stroke-width='0.75' stroke-opacity='0.14'%3E%3Cpath d='M32 4L40 24L60 32L40 40L32 60L24 40L4 32L24 24Z'/%3E%3Ccircle cx='32' cy='32' r='10'/%3E%3Cpath d='M12 12L52 12L52 52L12 52Z' stroke-opacity='0.07'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.islamic-pattern-dark {
+  background-image: url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23E6C875' stroke-width='0.8' stroke-opacity='0.12'%3E%3Cpolygon points='36,6 44,28 66,36 44,44 36,66 28,44 6,36 28,28'/%3E%3Ccircle cx='36' cy='36' r='12'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Fine golden hairline divider with black & gold decorative dots */
+.gold-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+.gold-divider::before,
+.gold-divider::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, #C9A23F 50%, transparent);
+}
+
+/* Elegant Card Surface */
+.noor-card {
+  background-color: #FFFDF7;
+  border: 1px solid rgba(201, 162, 63, 0.35);
+  box-shadow: 0 10px 30px -16px rgba(6, 46, 36, 0.16);
+}
+
+.noor-card-reading {
+  background-color: #FAF6EC;
+  border: 1px solid rgba(154, 123, 44, 0.35);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF6EC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C9A23F;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9A7B2C;
+}
