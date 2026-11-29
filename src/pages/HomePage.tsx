@@ -123,7 +123,7 @@ export const HomePage: React.FC = () => {
         <div className="mx-auto max-w-7xl px-4 py-10 sm:py-14">
           <div className="text-center space-y-3">
             <p className="font-quran text-2xl text-[#E6C875] sm:text-3xl">{t.home.heroBismillah}</p>
-            <h1 className="text-3xl font-bold text-green-500 sm:text-5xl">{t.brandName}</h1>
+            <h1 className="text-3xl font-bold text-green-800 sm:text-5xl">{t.brandName}</h1>
             <p className="mx-auto max-w-3xl text-sm text-[#FAF6EC]/90 sm:text-base">{t.tagline}</p>
             <p className="text-xs text-[#E6C875]/90">{t.home.heroWelcome}</p>
           </div>
